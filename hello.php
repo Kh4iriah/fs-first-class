@@ -14,7 +14,7 @@ $berat = 30.5;
 $isStudent = true;
 
 # You can also include HTML tags inside echo
-echo "<h1>Welcome to PHP Programming</h1>";
+echo "<h1>Welcome to Full Stack Web Development class</h1>";
 echo "<br>";
 echo "<h2>Selamat Datang $nama</h2>";
 
